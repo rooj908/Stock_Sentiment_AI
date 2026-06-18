@@ -1,0 +1,7 @@
+streamlit
+groq
+plotly
+pandas
+scikit-learn
+vaderSentiment
+pyngrok
